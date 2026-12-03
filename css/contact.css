@@ -149,6 +149,10 @@
 .contact-card .cc-name-in.is-en {
   font-family: "Honk", "Bebas Neue", sans-serif;
   font-size: calc(var(--u) * 7.3);
+  /* Honk is a color font; Google Fonts sets --google-font-color-honk: none on body,
+     which drops our lime unless we re-assert it here. */
+  --google-font-color-honk: var(--cc-lime);
+  color: var(--cc-lime);
 }
 
 .contact-card .cc-name-in.is-te {
